@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.linote.mu300band.lite",
+    "restype": "quick_app",
+    "name": "网络面板lite",
+    "description": "在小米手环上看 MU300 / UFI 设备状态：运营商、制式、信号、RSRP·SINR·频段、今日/本月流量、实时速率、CPU/内存/电池、温度/运行时间、热点/数据卡。标题前红黄绿状态点，左右滑切换看板/重启页，双击屏幕刷新，30 秒更新一次。精简版控制只保留重启设备，其余控制代码全部删除，可与完整版共存。无插件推送数据时首页有文字提示，并可点「模拟展示」预览界面。\n\n支持被控设备三模式：OpenWrt（kann / MiniKano 固件）、UFI 通用版、UFI 开源版。\n手环适配：8/9/10 Pro（336×480 原生），8/9 标准版、10/11 标准版窄屏自适应。\n\n重要：必须同时安装同名 AstroBox 插件「网络面板lite」并在插件里配置设备信息推送数据，手环本身不能联网拉取。插件在 AstroBox 插件市场安装（或本地导入 abp）。AstroBox 需后台保活（自启动+省电无限制）。\n\n安装：AstroBox 安装手环 rpk + 插件，插件里填设备地址/账号/密码保存测试，手环打开应用。",
+    "preview": [
+      "media/1000037340.png",
+      "media/1000037339.png",
+      "media/1000037338.png"
+    ],
+    "icon": "media/1000037337.png",
+    "cover": "media/1000037336.png",
+    "author": [
+      {
+        "name": "Lino99",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "Lino笔记",
+      "url": "https://www.linote.top/",
+      "icon": "note"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.12",
+      "file_name": "downloads/mu300band-lite-1.0.12.rpk",
+      "versionCode": 13
+    },
+    "xmb10p": {
+      "version": "1.0.12",
+      "file_name": "downloads/mu300band-lite-1.0.12.rpk",
+      "versionCode": 13
+    }
+  },
+  "ext": {}
+}
