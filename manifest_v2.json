@@ -9,8 +9,8 @@
       "media/1000037672.png",
       "media/1000037535.png",
       "media/1000037541.png",
-      "media/1000037472.png",
-      "media/1000037471.png"
+      "media/1000037850.png",
+      "media/1000037853.png"
     ],
     "icon": "media/1000037337.png",
     "cover": "media/1000037674.png",
@@ -40,89 +40,89 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Z版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmrw5": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板F版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmrw5xring": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板F版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmrw6": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板F版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb10": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Z版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb10nfc": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Z版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb10p": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板F版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb11": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Z版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb11nfc": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Z版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmb9p": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板F版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws3": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws4xring": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws441": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws4": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws541": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     },
     "xmws5": {
-      "version": "1.3.45",
-      "file_name": "downloads/mu300band-lite-1.3.45.rpk",
-      "versionCode": 68
+      "version": "1.3.47",
+      "file_name": "downloads/网络面板Y版-v1.3.47.rpk",
+      "versionCode": 70
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.3.45",
+      "version": "1.3.47",
       "strategy": "prompt"
     },
     "bundledResources": {
